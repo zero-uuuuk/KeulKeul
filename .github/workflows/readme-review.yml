@@ -23,7 +23,7 @@ jobs:
     if: ${{ !github.event.pull_request.draft }}
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Review README index with OpenAI
         run: python3 .github/scripts/readme_review.py
         env:
