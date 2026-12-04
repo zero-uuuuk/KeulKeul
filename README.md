@@ -64,8 +64,12 @@ assignment
 │   └── GPU Quota 준비, EC2 GPU에서 VLM LoRA 미세조정
 ├── week15-bedrock
 │   └── Bedrock 모델 호출, Knowledge Bases 문서 검색, RAG 비교
-└── week16-firehose
-    └── Firehose·Lambda 변환으로 따릉이 데이터 적재, Athena 대시보드
+├── week16-firehose
+│   └── Firehose·Lambda 변환으로 따릉이 데이터 적재, Athena 대시보드
+├── week17-alb-fargate
+│   └── ALB·ECS Fargate 연쇄 장애 재현, 헬스체크 설정 비교, 장애 대응
+└── week18-ai-code-review
+    └── GitHub Actions, OpenAI 기반 PR 리뷰 봇, 실습 구성 목차 점검
 ```
 
 ---
